@@ -3,145 +3,334 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Account & Data Deletion - Teen Patti X</title>
+  <title>Account &amp; Data Deletion — Teen Patti X | Jeet Creationz</title>
+  <meta name="description" content="Official Account and Data Deletion instructions for Teen Patti X (jeet.creationz.teen) by Jeet Creationz." />
   <style>
     :root {
-      --bg: #081016;
-      --card: #0f1b24;
-      --border: rgba(255, 215, 0, 0.22);
-      --gold: #f5c542;
-      --text: #eef3f7;
-      --muted: #9fb0be;
-      --danger: #ef5350;
+      --bg-deep: #060b0f;
+      --bg-surface: rgba(13, 24, 31, 0.88);
+      --bg-card: rgba(18, 32, 41, 0.78);
+      --border-gold: rgba(212, 175, 55, 0.35);
+      --border-subtle: rgba(255, 255, 255, 0.09);
+      --gold-bright: #ffd54f;
+      --gold-mid: #d4af37;
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --crimson: #ef4444;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: radial-gradient(circle at top right, #0e2923 0%, #071117 45%, #05090d 100%);
+      color: var(--text-primary);
+      line-height: 1.68;
+      min-height: 100vh;
+      padding: 20px 16px 48px;
     }
+
     .container {
-      max-width: 760px;
+      max-width: 860px;
       margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px 24px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
     }
-    .badge {
-      display: inline-block;
-      background: rgba(245, 197, 66, 0.14);
-      color: var(--gold);
-      border: 1px solid var(--border);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.4px;
-      margin-bottom: 12px;
-    }
-    h1 {
-      font-size: 24px;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-    .subtitle {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 24px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      padding-bottom: 16px;
-    }
-    h2 {
-      font-size: 17px;
-      color: #ffffff;
-      margin: 20px 0 10px;
-    }
-    p, li {
-      color: var(--muted);
-      font-size: 14.5px;
-    }
-    ol, ul {
-      padding-left: 20px;
-      margin-bottom: 14px;
-    }
-    li { margin-bottom: 8px; }
-    strong { color: var(--text); }
-    .warning-box {
-      background: rgba(239, 83, 80, 0.1);
-      border: 1px solid rgba(239, 83, 80, 0.35);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin: 18px 0;
-    }
-    .warning-box strong { color: #ff8a80; }
-    .email-link {
-      color: var(--gold);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .footer {
-      margin-top: 28px;
-      padding-top: 16px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      font-size: 12.5px;
-      color: var(--muted);
+
+    .top-nav {
       display: flex;
+      flex-wrap: wrap;
+      align-items: center;
       justify-content: space-between;
+      gap: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      padding: 12px 18px;
+      margin-bottom: 22px;
+      backdrop-filter: blur(12px);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--gold-bright);
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links {
+      display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
-    .footer a { color: var(--gold); text-decoration: none; }
-  </style>
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.03);
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #0b1218;
+      background: linear-gradient(135deg, #ffd54f, #d4af37);
+      border-color: #ffd54f;
+      font-weight: 700;
+    }
+
+    .policy-shell {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 28px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(14px);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(255, 213, 79, 0.14);
+      color: var(--gold-bright);
+      border: 1px solid rgba(255, 213, 79, 0.35);
+    }
+
+    .pill-emerald {
+      background: var(--emerald-soft);
+      color: #6ee7b7;
+      border-color: rgba(16, 185, 129, 0.35);
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .meta-bar strong {
+      color: var(--text-secondary);
+    }
+
+    .notice-box {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.12), rgba(16, 185, 129, 0.08));
+      border: 1px solid rgba(255, 213, 79, 0.42);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+      color: #fef3c7;
+    }
+
+    .notice-box strong {
+      color: var(--gold-bright);
+    }
+
+    section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    p {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    li strong {
+      color: #ffffff;
+    }
+
+    a.inline-link {
+      color: var(--gold-bright);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .action-btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #ef4444, #b91c1c);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      border: 1px solid rgba(252, 165, 165, 0.45);
+      box-shadow: 0 6px 18px rgba(239, 68, 68, 0.25);
+    }
+
+    .danger-note {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #fecaca;
+      font-size: 0.88rem;
+      margin-top: 14px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    footer a {
+      color: var(--gold-bright);
+      text-decoration: none;
+      margin: 0 6px;
+    }
+
+    @media (max-width: 600px) {
+      .policy-shell {
+        padding: 20px 16px;
+      }
+      h1 {
+        font-size: 1.42rem;
+      }
+      section {
+        padding: 15px 15px;
+      }
+    }
+</style>
 </head>
 <body>
   <div class="container">
-    <span class="badge">Jeet Creationz • Official Policy</span>
-    <h1>Account &amp; Data Deletion Request — Teen Patti X</h1>
-    <p class="subtitle">
-      Application: <strong>Teen Patti X</strong> (Package: <code>jeet.creationz.teen</code>) &nbsp;|&nbsp;
-      Developer: <strong>Jeet Creationz</strong>
-    </p>
+    
+    <nav class="top-nav">
+      <a href="index.html" class="brand-link">♠️ Jeet Creationz • Official Policy</a>
+      <div class="nav-links">
+        <a href="teenpatti-policy.html">Privacy Policy</a>
+        <a href="teenpatti-terms.html">Terms of Use</a>
+        <a href="teenpatti-delete-account.html" class="active">Delete Account</a>
+      </div>
+    </nav>
 
-    <p>
-      Players of <strong>Teen Patti X</strong> have full control over their account and associated game data. You can permanently delete your account and personal progress at any time using either of the methods below.
-    </p>
+    <main class="policy-shell">
+      <div class="badge-row">
+        <span class="pill">GOOGLE PLAY DATA SAFETY</span>
+        <span class="pill pill-emerald">SELF-SERVICE &amp; EMAIL DELETION</span>
+      </div>
+      <h1>Account &amp; Data Deletion Request — Teen Patti X</h1>
+      <div class="meta-bar">
+        <strong>Application:</strong> Teen Patti X (<code>jeet.creationz.teen</code>) &nbsp;|&nbsp;
+        <strong>Developer:</strong> Jeet Creationz &nbsp;|&nbsp;
+        <strong>Support Email:</strong> <a href="mailto:jeetcreation03@gmail.com" class="inline-link">jeetcreation03@gmail.com</a>
+      </div>
 
-    <h2>Method 1: Instant In-App Account Deletion (Recommended)</h2>
-    <ol>
-      <li>Open <strong>Teen Patti X</strong> on your Android device.</li>
-      <li>On the top-right corner of the Lobby screen, tap the <strong>Settings (⚙)</strong> icon.</li>
-      <li>Inside <strong>Settings &amp; Preferences</strong>, tap the red <strong>Delete Account</strong> button.</li>
-      <li>Confirm your choice in the confirmation popup. Your account and game data will be permanently erased immediately.</li>
-    </ol>
+      <p style="margin-bottom: 18px;">Players of <strong>Teen Patti X</strong> have complete control over their account and associated game data. You can permanently delete your account and personal progress at any time using either of the two methods below:</p>
 
-    <h2>Method 2: Request Deletion via Email (If App is Uninstalled)</h2>
-    <p>
-      If you have already uninstalled <strong>Teen Patti X</strong> and cannot access the in-app option, send an email to
-      <a class="email-link" href="mailto:jeetcreation03@gmail.com?subject=Teen%20Patti%20X%20-%20Account%20Deletion%20Request">jeetcreation03@gmail.com</a>
-      from the Google email address linked to your game account with the subject line <strong>"Teen Patti X - Account Deletion Request"</strong>. We will process your request and permanently delete your records within <strong>7 business days</strong>.
-    </p>
+      <section>
+        <h2>Method 1: Instant In-App Account Deletion (Recommended)</h2>
+        <ol>
+          <li>Open <strong>Teen Patti X</strong> on your Android device.</li>
+          <li>On the top-right corner of the Lobby screen, tap the <strong>Settings (⚙)</strong> icon.</li>
+          <li>Inside <strong>Settings &amp; Preferences</strong>, tap the red <strong>Delete Account</strong> button.</li>
+          <li>Confirm your choice in the confirmation dialog. Your account and game data will be <strong>permanently erased immediately</strong>.</li>
+        </ol>
+      </section>
 
-    <h2>What Data Is Deleted vs. Retained</h2>
-    <ul>
-      <li><strong>Permanently Deleted Immediately:</strong> Your Firebase Authentication user record (UID &amp; linked email), Player Display Name, Virtual Chips balance, unlocked Table Themes &amp; Card Backs, VIP Pass status, daily streak progress, XP level, and career match statistics.</li>
-      <li><strong>Retained Data:</strong> Zero personal gameplay data is retained after deletion. Minimal anonymized purchase receipts may remain solely within Google Play Billing records as required by tax and financial compliance laws.</li>
-    </ul>
+      <section>
+        <h2>Method 2: Request Deletion via Email (If App Is Uninstalled)</h2>
+        <p>If you have already uninstalled Teen Patti X and cannot access the in-app option, send an email to <a href="mailto:jeetcreation03@gmail.com" class="inline-link">jeetcreation03@gmail.com</a> from the Google email address linked to your game account (or include your in-game display name) with the subject line <code>Teen Patti X - Account Deletion Request</code>. We will verify and permanently delete your records within <strong>7 business days</strong>.</p>
+        <a href="mailto:jeetcreation03@gmail.com?subject=Teen%20Patti%20X%20-%20Account%20Deletion%20Request&body=Hello%20Jeet%20Creationz%2C%0A%0APlease%20permanently%20delete%20my%20Teen%20Patti%20X%20account%20and%20all%20associated%20game%20data.%0A%0ALinked%20Google%20Email%20%2F%20Display%20Name%3A%20%0A%0AThank%20you." class="action-btn">✉️ Send Account Deletion Email</a>
+      </section>
 
-    <div class="warning-box">
-      <strong>Important Notice:</strong> Account deletion is permanent and irreversible. Once deleted, your virtual chips, VIP perks, and unlocked themes cannot be recovered.
-    </div>
+      <section>
+        <h2>What Data Is Deleted vs. Retained</h2>
+        <ul>
+          <li><strong>Permanently Deleted Immediately:</strong> Your Firebase Authentication user record (UID &amp; linked Google email), Player Display Name, Virtual Chip wallet balance, unlocked Table Themes &amp; Card Backs, Daily Free-Chip Reward Ladder progress, XP level, and career match statistics.</li>
+          <li><strong>Voice Chat Audio (Never Stored):</strong> Optional Private Room voice chat uses real-time peer-to-peer transmission only and is never recorded or stored on any server.</li>
+          <li><strong>Retained Data:</strong> Zero personal gameplay or profile data is retained after deletion. Minimal anonymized transaction records (if any optional Google Play Billing purchase was made) may be retained solely within Google Play financial records as required by tax and accounting laws.</li>
+        </ul>
+        <div class="danger-note">
+          <strong>⚠️ Irreversible Action:</strong> Account deletion is permanent and cannot be undone. Once deleted, your virtual chips, unlocked themes, and match history cannot be recovered.
+        </div>
+      </section>
+    </main>
+    
+    <footer>
+      <p>© 2026 Jeet Creationz. All rights reserved.</p>
+      <p style="margin-top: 6px;">
+        <a href="index.html">Developer Home</a> •
+        <a href="teenpatti-policy.html">Privacy Policy</a> •
+        <a href="teenpatti-terms.html">Terms of Use</a> •
+        <a href="teenpatti-delete-account.html">Account Deletion</a>
+      </p>
+    </footer>
 
-    <div class="footer">
-      <span>© 2026 Jeet Creationz. All rights reserved.</span>
-      <span>
-        <a href="https://jeet7738.github.io/jeetcreationz/teenpatti-policy.html">Privacy Policy</a> &nbsp;•&nbsp;
-        <a href="https://jeet7738.github.io/jeetcreationz/teenpatti-terms.html">Terms of Use</a>
-      </span>
-    </div>
   </div>
 </body>
 </html>
