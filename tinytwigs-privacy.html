@@ -5,47 +5,174 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — TinyTwigs</title>
   <style>
+    /* Change these hex values anytime to match your exact website palette */
+    :root {
+      --bg-base: #070b14;
+      --bg-glow-1: rgba(0, 212, 255, 0.14);
+      --bg-glow-2: rgba(99, 102, 241, 0.16);
+      --card-bg: rgba(15, 23, 42, 0.88);
+      --card-border: rgba(148, 163, 184, 0.18);
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --badge-bg: rgba(16, 185, 129, 0.14);
+      --badge-border: rgba(16, 185, 129, 0.35);
+      --badge-text: #6ee7b7;
+      --code-bg: rgba(30, 41, 59, 0.9);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.65;
-      color: #24303f;
-      background: #f6fbff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.7;
+      color: var(--text-primary);
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 15% 10%, var(--bg-glow-1), transparent 40%),
+        radial-gradient(circle at 85% 90%, var(--bg-glow-2), transparent 42%);
+      background-attachment: fixed;
       margin: 0;
-      padding: 24px 16px;
+      padding: 32px 16px;
+      min-height: 100vh;
     }
+
     .container {
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto;
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 32px 24px;
-      box-shadow: 0 8px 24px rgba(36, 48, 63, 0.08);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
-    h1 { color: #1b6ca8; margin-top: 0; font-size: 1.9rem; }
-    h2 { color: #2b4a67; margin-top: 28px; font-size: 1.2rem; border-bottom: 2px solid #e8f3fc; padding-bottom: 6px; }
+
     .badge {
       display: inline-block;
-      background: #e7f7ee;
-      color: #166534;
+      background: var(--badge-bg);
+      border: 1px solid var(--badge-border);
+      color: var(--badge-text);
       font-weight: 600;
-      font-size: 0.9rem;
-      padding: 6px 12px;
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+      padding: 5px 14px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
-    ul { padding-left: 20px; }
-    .meta { color: #5b6b7c; font-size: 0.95rem; }
+
+    h1 {
+      margin: 0 0 12px 0;
+      font-size: 2rem;
+      line-height: 1.2;
+      background: linear-gradient(90deg, #ffffff 0%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .meta {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      padding: 14px 16px;
+      background: rgba(2, 6, 23, 0.45);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      margin: 16px 0 24px 0;
+    }
+
+    .meta strong {
+      color: var(--text-primary);
+    }
+
+    h2 {
+      color: var(--accent);
+      margin-top: 30px;
+      margin-bottom: 10px;
+      font-size: 1.18rem;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    p, li {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      background: var(--code-bg);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 12px;
+    }
+
+    .contact-box strong {
+      color: var(--text-primary);
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--card-border);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 24px 18px;
+        border-radius: 16px;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
   </style>
 </head>
 <body>
-  <div class="container">
+  <main class="container">
     <span class="badge">Ad-Free &amp; Kid-Safe</span>
     <h1>Privacy Policy for TinyTwigs</h1>
-    <p class="meta">
+
+    <div class="meta">
       <strong>App Name:</strong> TinyTwigs (<code>jeet.creationz.tiny</code>)<br />
       <strong>Developer:</strong> Jeet Creationz<br />
       <strong>Effective Date:</strong> December 20, 2026
-    </p>
+    </div>
 
     <p>
       TinyTwigs is an educational learning and play app designed for toddlers and preschoolers.
@@ -106,11 +233,16 @@
     </p>
 
     <h2>8. Contact Us</h2>
-    <p>
-      If parents or guardians have any questions about this Privacy Policy, please contact us at:<br />
-      <strong>Email:</strong> [YOUR_SUPPORT_EMAIL]<br />
-      <strong>Developer Page:</strong> https://jeet7738.github.io/jeetcreationz/
-    </p>
-  </div>
+    <div class="contact-box">
+      <p style="margin: 0;">
+        If parents or guardians have any questions about this Privacy Policy, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:jeetcreation03@gmail.com">jeetcreation03@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2026 Jeet Creationz. All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>
